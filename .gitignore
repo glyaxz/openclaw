@@ -1,0 +1,21 @@
+# Secrets (install-openclaw.sh genera $DATA_DIR/.env con tokens y API keys)
+.env
+.env.local
+.env.bak.*
+*.env
+
+# Datos persistentes del contenedor (DATA_DIR/config, workspace, secrets)
+/config/
+/workspace/
+/auth-profile-secrets/
+*.db
+*.log
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
